@@ -1,0 +1,257 @@
+{
+"maj": "2026-12-30T14:09:14Z",
+"statut": "sans_cle",
+"credits": null,
+"resultats": "2026-12-13",
+"tournoi": {
+"nom": "Australian Open",
+"annee": 2027,
+"surface": "Hard",
+"periode": "mi-janvier",
+"tirage": "2027-01-14"
+},
+"matchs": [],
+"forme": [
+{
+"n": "Carlos Alcaraz",
+"r": 3,
+"f": [
+22,
+1
+],
+"s": [
+82,
+11
+]
+},
+{
+"n": "Alexander Zverev",
+"r": 1,
+"f": [
+14,
+5
+],
+"s": [
+73,
+28
+]
+},
+{
+"n": "Daniil Medvedev",
+"r": 5,
+"f": [
+17,
+6
+],
+"s": [
+73,
+31
+]
+},
+{
+"n": "Ben Shelton",
+"r": 4,
+"f": [
+8,
+5
+],
+"s": [
+60,
+29
+]
+},
+{
+"n": "Alex de Minaur",
+"r": 9,
+"f": [
+10,
+4
+],
+"s": [
+73,
+30
+]
+},
+{
+"n": "Novak Djokovic",
+"r": 11,
+"f": [
+7,
+3
+],
+"s": [
+39,
+14
+]
+},
+{
+"n": "Taylor Fritz",
+"r": 10,
+"f": [
+13,
+5
+],
+"s": [
+72,
+33
+]
+},
+{
+"n": "Arthur Fils",
+"r": 7,
+"f": [
+8,
+7
+],
+"s": [
+42,
+22
+]
+},
+{
+"n": "Jiri Lehecka",
+"r": 14,
+"f": [
+12,
+5
+],
+"s": [
+59,
+30
+]
+},
+{
+"n": "Tommy Paul",
+"r": 14,
+"f": [
+10,
+5
+],
+"s": [
+47,
+23
+]
+},
+{
+"n": "Felix Auger-Aliassime",
+"r": 17,
+"f": [
+2,
+3
+],
+"s": [
+62,
+25
+]
+},
+{
+"n": "Alejandro Davidovich Fokina",
+"r": 26,
+"f": [
+7,
+1
+],
+"s": [
+49,
+26
+]
+},
+{
+"n": "Rafael Jodar",
+"r": 10,
+"f": [
+9,
+8
+],
+"s": [
+27,
+19
+]
+},
+{
+"n": "Lorenzo Musetti",
+"r": 27,
+"f": [
+13,
+4
+],
+"s": [
+53,
+28
+]
+},
+{
+"n": "Frances Tiafoe",
+"r": 8,
+"f": [
+3,
+6
+],
+"s": [
+43,
+31
+]
+},
+{
+"n": "Jakub Mensik",
+"r": 15,
+"f": [
+4,
+4
+],
+"s": [
+51,
+29
+]
+},
+{
+"n": "Valentin Vacherot",
+"r": 27,
+"f": [
+9,
+4
+],
+"s": [
+35,
+17
+]
+},
+{
+"n": "Casper Ruud",
+"r": 18,
+"f": [
+8,
+5
+],
+"s": [
+41,
+25
+]
+},
+{
+"n": "Learner Tien",
+"r": 19,
+"f": [
+3,
+4
+],
+"s": [
+54,
+31
+]
+},
+{
+"n": "Francisco Cerundolo",
+"r": 20,
+"f": [
+5,
+5
+],
+"s": [
+35,
+26
+]
+}
+],
+"evenements": []
+}
