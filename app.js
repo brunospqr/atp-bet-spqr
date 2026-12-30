@@ -1,5 +1,5 @@
 'use strict';
-/* Premier Tour : sélection des matchs, tickets combinés et bilan. Tes tickets restent sur ton appareil. */
+/* Tennis Bet : sélection des matchs, tickets combinés et bilan. Tes tickets restent sur ton appareil. */
 {
 const BOOKS={betclic_fr:'Betclic',winamax_fr:'Winamax',unibet_fr:'Unibet',pmu_fr:'PMU',netbet_fr:'NetBet'},AUTRE='Autre';
 const SURF={Hard:['dur','dur'],Clay:['terre battue','terre'],Grass:['gazon','gazon']},NB=20,K='atp-bet-spqr-v1';
@@ -45,7 +45,7 @@ $('toast').lastChild.onclick=()=>{undo&&undo();undo=null;$('toast').hidden=true;
 function draw(){const d=src(),v=S.v;for(const q of['sel','par','bil'])$('v-'+q).hidden=v!=q;for(const b of $('nav').children)b.setAttribute('aria-current',b.dataset.v==v);
  $('demo').hidden=!S.demo;document.body.dataset.t=d?.tournoi.nom||'Australian Open';
  for(const q of['ttl','sub','key','cwrap'])$(q).toggleAttribute('hidden',v!='sel');$('hw').style.paddingBottom=v=='sel'?'':'18px';
- if(d)selection(d);else{$('ttl').textContent='Premier Tour';$('sub').textContent=hors?'Données indisponibles. Vérifie ta connexion, puis rouvre l\'appli.':'Chargement…';$('key').innerHTML='';$('v-sel').hidden=true;$('sb').hidden=true}
+ if(d)selection(d);else{$('ttl').textContent='Tennis Bet';$('sub').textContent=hors?'Données indisponibles. Vérifie ta connexion, puis rouvre l\'appli.':'Chargement…';$('key').innerHTML='';$('v-sel').hidden=true;$('sb').hidden=true}
  paris();bilan();save();$('full').hidden=!plein}
 
 function selection(d){const t=d.tournoi,[sf,sc]=SURF[t.surface]||SURF.Hard,all=matchs(),B=!!all.length;
@@ -97,11 +97,11 @@ $('frm').onsubmit=e=>{e.preventDefault();if(!cur)return;keep();const q=cur,t=q.t
  S.T=neu?o.concat(N):o.map(x=>x.g==q.g?N[0]:x);if(neu){S.sel[t]=[];S.v='par';S.f='all'}$('dlg').close();toast(neu?(N.length>1?N.length+' tickets enregistrés':'Ticket enregistré'):'Ticket modifié',()=>{S.T=o;S.sel[t]=os;if(neu)S.v='sel'});draw();if(neu)scrollTo(0,0)};
 
 /* ---- sauvegarde ---- */
-async function exporte(){const nom=`premier-tour-${today()}.json`,f=new File([JSON.stringify({app:'premier-tour',v:1,T:S.T},null,1)],nom,{type:'application/json'});
- try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'Sauvegarde Premier Tour'});return}}catch(e){if(e.name=='AbortError')return}
+async function exporte(){const nom=`tennis-bet-${today()}.json`,f=new File([JSON.stringify({app:'premier-tour',v:1,T:S.T},null,1)],nom,{type:'application/json'});
+ try{if(navigator.canShare?.({files:[f]})){await navigator.share({files:[f],title:'Sauvegarde Tennis Bet'});return}}catch(e){if(e.name=='AbortError')return}
  const a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=nom;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),5000);toast('Sauvegarde téléchargée')}
 $('imp').onchange=async e=>{const f=e.target.files[0];e.target.value='';if(!f)return;try{const x=JSON.parse(await f.text()),bon=q=>q&&typeof q.g=='string'&&typeof q.t=='string'&&typeof q.d=='string'&&q.m>0&&q.no>0&&Array.isArray(q.l)&&q.l.length&&q.l.every(k=>k.c>1&&typeof k.p=='string');
- if(x.app!='premier-tour'||!Array.isArray(x.T)||!x.T.every(bon))throw 0;const o=S.T,ids=new Set(x.T.map(q=>q.g));S.T=o.filter(q=>!ids.has(q.g)).concat(x.T);toast(pl(x.T.length,'ticket')+' restauré'+(x.T.length>1?'s':''),()=>S.T=o);draw()}catch{toast('Ce fichier n\'est pas une sauvegarde Premier Tour')}};
+ if(x.app!='premier-tour'||!Array.isArray(x.T)||!x.T.every(bon))throw 0;const o=S.T,ids=new Set(x.T.map(q=>q.g));S.T=o.filter(q=>!ids.has(q.g)).concat(x.T);toast(pl(x.T.length,'ticket')+' restauré'+(x.T.length>1?'s':''),()=>S.T=o);draw()}catch{toast('Ce fichier n\'est pas une sauvegarde Tennis Bet')}};
 
 /* ---- actions ---- */
 document.addEventListener('change',e=>{const c=e.target.dataset.c;if(c==null)return;const l=sel();S.sel[cle()]=e.target.checked?[...l,c]:l.filter(x=>x!=c);draw();document.getElementById('c'+c)?.focus({preventScroll:true})});

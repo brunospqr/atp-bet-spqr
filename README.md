@@ -1,4 +1,4 @@
-# Premier Tour (atp-bet-spqr)
+# Tennis Bet (atp-bet-spqr)
 
 Appli web personnelle : sélection de matchs du 1er tour des Grands Chelems (tableau masculin), tickets combinés, historique et bilan.
 

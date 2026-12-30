@@ -1,4 +1,4 @@
-const C='premier-tour-1',F=['./','index.html','app.js','manifest.webmanifest','data/app.json','data/demo.json','icons/192.png','icons/180.png'];
+const C='premier-tour-2',F=['./','index.html','app.js','manifest.webmanifest','data/app.json','data/demo.json','icons/192.png','icons/180.png'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(c=>Promise.allSettled(F.map(f=>c.add(f)))))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(k=>Promise.all(k.filter(x=>x.startsWith('premier-tour-')&&x!=C).map(x=>caches.delete(x)))).then(()=>self.clients.claim())));
 // Réseau d'abord, copie locale si hors connexion
